@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#14243b">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+    <title>Smart Calculator V2.2</title>
+</head>
+
+<body>
+    <header>
+        <h1>Smart Calculator <small>V2.2</small></h1>
+        <div><select id="lang" aria-label="Language">
+                <option value="0">English</option>
+                <option value="1">मराठी</option>
+                <option value="2">हिन्दी</option>
+            </select> <button id="theme" aria-label="Toggle theme">◐</button> <button id="install"
+                hidden>Install</button></div>
+    </header>
+    <main>
+        <aside class="tools">
+            <div class="compact-tools"><label for="toolselect" id="selectcaption">Calculator tools</label><select
+                    id="toolselect" aria-labelledby="selectcaption"></select></div>
+            <details id="toolmenu" open>
+                <summary>☷ <span id="toolcaption">Calculator tools</span></summary><input id="toolsearch" type="search"
+                    placeholder="Search calculators" aria-label="Search calculators">
+                <nav id="nav" aria-label="Calculator tools"></nav>
+            </details>
+        </aside>
+        <section>
+            <h2 id="title"></h2>
+            <div id="panel"></div><output id="result" aria-live="polite"></output>
+        </section>
+        <section class="historycard">
+            <h2 id="ht"></h2>
+            <div class="actions"><button id="pdf">PDF / Print</button><button id="excel">Excel (.xlsx)</button><button
+                    id="clear">Clear history</button></div>
+            <div id="history"></div>
+        </section>
+    </main>
+    <footer>Local-first • No account required • Estimates are indicative</footer>
+    <script src="math.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
