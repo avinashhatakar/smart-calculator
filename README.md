@@ -1,286 +1,209 @@
 # Smart Calculator V2.3
 
-### Advanced Responsive Web-Based Calculator
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Calculator-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://avinashhatakar.github.io/smart-calculator/smart-calculator-v2.2/)
 
-A modern, lightweight, user-friendly, multilingual calculator application designed for mobile phones, tablets, laptops and desktop computers.
+**🌐 Live Website:** [Open Smart Calculator](https://avinashhatakar.github.io/smart-calculator/smart-calculator-v2.2/)
 
-## 1. Application Information
+![Version](https://img.shields.io/badge/Version-2.3-blue)
+![Platform](https://img.shields.io/badge/Platform-Web%20%7C%20PWA-green)
+![Responsive](https://img.shields.io/badge/Responsive-Mobile%20%7C%20Tablet%20%7C%20Desktop-orange)
+![Hosting](https://img.shields.io/badge/Hosting-GitHub%20Pages-black)
+![Cost](https://img.shields.io/badge/Cost-Free-brightgreen)
 
-- Application: Smart Calculator
-- Version: V2.3
-- Developer: Swapnapurti Paints & Services
-- Platform: Web Application / Progressive Web App (PWA)
-- Technology: HTML5, CSS3 and JavaScript
-- Hosting: XAMPP / Web Hosting
-- Database: Not required
-- API Key: Not required for core calculations
+## Advanced Responsive Web-Based Calculator
 
-## 2. Calculator Modules
+Smart Calculator is a modern, lightweight, user-friendly and multilingual web application designed for mobile phones, tablets, laptops and desktop computers.
 
-- Standard Calculator
-- Scientific Calculator
-- Indian GST Calculator
-- Discount Calculator
-- Profit and Loss Calculator
-- EMI and Loan Calculator
-- Simple Interest Calculator
-- Compound Interest Calculator
-- Age Calculator
-- Date Difference Calculator
-- Length Converter
-- Weight Converter
-- Area Converter
-- Square Feet and Square Metre Converter
-- Painting Material and Cost Calculator
-- Construction Calculator
-- Electricity Bill Calculator
+## 🚀 Features
 
-## 3. Additional Features
-
-- Responsive mobile, tablet and desktop layout
-- Mobile and tablet dropdown navigation
-- Desktop sidebar navigation
+- Standard and scientific calculators
+- Indian GST calculator
+- Discount, profit and loss calculator
+- EMI and loan calculator
+- Simple and compound interest
+- Age and date calculator
+- Length, weight and area converter
+- Square feet and square metre converter
+- Painting material and cost calculator
+- Construction calculator
+- Electricity bill calculator
+- Voice input calculator
+- Persistent calculation history
+- PDF and Excel export
+- Offline Progressive Web App (PWA)
 - Light and dark themes
-- English, Marathi and Hindi interface
-- Voice input through supported browsers
-- Keyboard input support
-- Persistent local calculation history
-- PDF export through browser printing
-- Excel (.xlsx) export
-- Installable Progressive Web App
-- Offline core calculations
-- No external CDN dependencies
+- English, Marathi and Hindi language support
 
-## 4. Software Requirements
+## 📱 Responsive Design
 
-- Windows 10 or Windows 11
-- XAMPP with Apache
-- Google Chrome or Microsoft Edge recommended
-- Node.js optional for automated testing
-- Internet connection optional for core calculations
+- Mobile-friendly interface
+- Tablet-friendly layout
+- Desktop sidebar navigation
+- Mobile and tablet dropdown navigation
+- Touch-friendly calculator buttons
+- Responsive input forms
+- Modern and attractive user interface
 
-MySQL, PHP and paid API services are not required.
+## 🛠️ Technologies Used
 
-## 5. Project Structure
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure |
+| CSS3 | Responsive design |
+| JavaScript | Calculation engine |
+| LocalStorage | Calculation history |
+| Service Worker | Offline support |
+| Web App Manifest | PWA installation |
+| Web Speech API | Voice recognition |
+| GitHub Pages | Online hosting |
 
-```text
-smart-calculator-v2.2/
-│
-├── index.html
-├── style.css
-├── app.js
-├── math.js
-├── manifest.json
-├── sw.js
-├── icon-192.png
-├── icon-512.png
-├── test.js
-└── README.md
-```
+## 🌐 Online Access
 
-## 6. XAMPP Installation
+The application is hosted using GitHub Pages.
 
-1. Install XAMPP on your Windows computer.
-2. Extract the application ZIP.
-3. Copy the project folder into:
+**Live URL:**
+
+https://avinashhatakar.github.io/smart-calculator/smart-calculator-v2.2/
+
+No registration, paid subscription or XAMPP installation is required to use the hosted calculator.
+
+## 📂 Project Structure
 
 ```text
-C:\xampp\htdocs\smart-calculator-v2.2\
+smart-calculator/
+├── README.md
+└── smart-calculator-v2.2/
+    ├── index.html
+    ├── style.css
+    ├── app.js
+    ├── math.js
+    ├── manifest.json
+    ├── sw.js
+    ├── icon-192.png
+    ├── icon-512.png
+    └── test.js
 ```
 
-4. Open XAMPP Control Panel.
-5. Start Apache.
-6. Open Google Chrome or Microsoft Edge.
-7. Visit:
+## 💻 Local Installation
+
+1. Download or clone the repository.
+2. Extract the project files.
+3. Copy the application folder into XAMPP htdocs.
+4. Start Apache.
+5. Open the following URL:
 
 ```text
 http://localhost/smart-calculator-v2.2/
 ```
 
-## 7. Mobile and Tablet Access
+MySQL, PHP and paid API keys are not required.
 
-Connect your computer and mobile device to the same Wi-Fi network.
+## 📲 Install as Mobile Application
 
-Open Windows Command Prompt and run:
-
-```cmd
-ipconfig
-```
-
-Find your computer's IPv4 address.
-
-Example:
-
-```text
-http://192.168.1.100/smart-calculator-v2.2/
-```
-
-Replace the example IP address with your actual computer IP address.
-
-Apache and Windows Firewall must allow local network access. Do not expose the development server directly to the public internet.
-
-## 8. PWA Installation
-
-1. Open the application in Chrome or Edge.
+1. Open the live calculator website in Chrome or another supported browser.
 2. Open the browser menu.
 3. Select Install App or Add to Home Screen, if available.
-4. Launch the calculator from your device.
+4. Launch Smart Calculator from your home screen.
 
-PWA functionality requires localhost or HTTPS and successful initial caching.
+Offline functionality requires successful initial caching.
 
-## 9. V2.3 Mathematical Engine Update
+## 🔒 Security and Privacy
 
-The updated math.js introduces:
-
-- Specific division-by-zero error messages
-- Improved expression validation
-- Unicode mathematical operator support
-- Invalid bracket detection
+- Custom mathematical expression parser
+- No JavaScript eval() execution
+- Input validation
+- Division-by-zero protection
+- Invalid expression detection
 - Numerical overflow protection
-- Improved EMI calculation stability
-- Strict date validation
-- Leap-year anniversary handling
-- Maximum expression length protection
-- Improved result formatting
+- Local calculation history
+- No required remote database
+- HTTPS hosting
+- No required third-party CDN dependencies
 
-### Expected Calculation Results
+## 🧮 Mathematical Engine
 
 | Expression | Expected Result |
 |---|---|
-| 0 / 0 | Undefined (0 ÷ 0) |
-| 10 / 0 | Cannot divide by zero |
-| 0 / 10 | 0 |
-| 10 / 2 | 5 |
+| 0 ÷ 0 | Undefined |
+| 10 ÷ 0 | Cannot divide by zero |
+| 0 ÷ 10 | 0 |
+| 10 ÷ 2 | 5 |
 | 5 × 5 | 25 |
 | 2 ^ 3 | 8 |
 | 50% | 0.5 |
 | (10 + 20) × 2 | 60 |
-| 10 + | Invalid expression |
 
-The app.js error handler must display the actual mathematical error message.
+## 🎨 Painting Calculator
 
-## 10. Security Features
+Designed for painting professionals and customers.
 
-- No JavaScript eval() execution
-- Custom mathematical expression parser
-- Input validation
-- Division-by-zero protection
-- Invalid expression rejection
-- Content Security Policy
-- Safe calculation history rendering
-- Local browser storage
-- No required remote database
-- No automatic transmission of calculation history
+- Total painting area
+- Doors and windows deduction
+- Net painting area
+- Paint coverage
+- Number of coats
+- Primer estimation
+- Material wastage
+- Material cost
+- Labour cost
+- Total estimated painting cost
 
-## 11. Offline Support
+## 📊 Export and History
 
-The service worker caches application resources for offline use.
+- Persistent browser-based calculation history
+- Excel (.xlsx) export
+- PDF export through browser printing
+- Calculation history management
 
-Core mathematical calculations do not require an internet connection.
+## 🧪 Testing
 
-Voice recognition may require internet access depending on browser implementation.
+Run automated tests using Node.js:
 
-## 12. Calculation History
-
-Calculation history is stored in browser localStorage.
-
-- History remains available after refreshing the page.
-- History can be exported.
-- Clearing browser storage deletes saved history.
-- History is not automatically synchronized between devices.
-
-## 13. Testing
-
-Install Node.js if required.
-
-Open Command Prompt:
-
-```cmd
-cd C:\xampp\htdocs\smart-calculator-v2.2
-```
-
-Run automated tests:
-
-```cmd
+```bash
 node test.js
 ```
 
 Check JavaScript syntax:
 
-```cmd
+```bash
 node --check math.js
 node --check app.js
 node --check sw.js
 ```
 
-## 14. Troubleshooting
+## 📌 Known Limitations
 
-### Application not opening
-
-- Verify Apache is running.
-- Check the project folder path.
-- Check the localhost URL.
-- Check Apache port configuration.
-
-### Old version still showing
-
-- Press Ctrl + Shift + R.
-- Open Developer Tools.
-- Select Application.
-- Select Service Workers.
-- Unregister the old service worker if necessary.
-- Refresh the application.
-
-Export calculation history before clearing site storage.
-
-### Voice input not working
-
-- Allow microphone permissions.
-- Use a supported browser.
-- Use localhost or HTTPS.
-- Check internet connectivity if required.
-
-### Division error
-
-Division by zero is undefined in ordinary arithmetic. The calculator must display an appropriate error instead of returning zero.
-
-## 15. Known Limitations
-
-- Voice recognition depends on browser support.
+- Voice recognition depends on browser support and may require internet access.
 - Some interface messages may remain in English.
-- PDF export uses browser printing.
-- Electricity calculations use simplified configurable rates.
-- Construction calculations provide basic concrete estimates.
-- Painting estimates depend on user-supplied coverage and material rates.
-- Browser storage is not a permanent backup.
-- Full physical-device and browser compatibility testing is pending.
-- V2.3 mathematical changes require integration and regression testing.
+- Electricity and construction calculators provide simplified estimates.
+- Painting estimates depend on actual material coverage and rates.
+- Clearing browser storage removes saved history.
+- Full cross-browser regression testing remains pending.
 
-## 16. Version History
+## 📝 Version History
 
-### V1.0
-Standard and scientific calculator.
+| Version | Description |
+|---|---|
+| V1.0 | Standard and scientific calculator |
+| V2.0 | Advanced calculators, export and offline PWA |
+| V2.1 | Premium responsive user interface |
+| V2.2 | Mobile and tablet dropdown navigation |
+| V2.3 | Mathematical engine and error-handling improvements |
 
-### V2.0
-Advanced calculator modules, multilingual interface, history, export and offline PWA.
+## 👨‍💻 Developer
 
-### V2.1
-Premium responsive user interface.
+**Swapnapurti Paints & Services**
 
-### V2.2
-Mobile and tablet dropdown navigation.
+- Website: https://swapnapurtipaints.in
+- Email: support@swapnapurtipaints.in
+- GitHub: https://github.com/avinashhatakar
 
-### V2.3 — Mathematical Engine Patch
-Improved calculation validation, division-by-zero handling, EMI stability and date validation.
+## ⭐ Support
 
-## 17. Developer and Support
-
-Swapnapurti Paints & Services
-
-Website: https://swapnapurtipaints.in
-
-Email: support@swapnapurtipaints.in
+If you find this project useful, consider giving the repository a star on GitHub.
 
 ---
 
-Smart Calculator — Simple, Smart and Responsive.
+**Smart Calculator — Simple, Smart, Fast and Responsive.**
+
+Developed by Swapnapurti Paints & Services.
